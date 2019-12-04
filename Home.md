@@ -4,4 +4,4 @@ Mikkel likes poopoo
 `x = "blob" 
 print(x)`
 
-![Det er flot](http://www.cinemazone.dk/images/image730.JPG)
+![Det er flot](http://www.cinemazone.dk/images/image1.JPG)
