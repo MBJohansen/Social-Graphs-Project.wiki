@@ -5,3 +5,7 @@ Mikkel likes poopoo
 print(x)`
 
 ![Det er flot](http://www.cinemazone.dk/images/image1.JPG)
+
+![Det er flot](https://media1.giphy.com/media/90m8XWiWBIEWssXhJJ/giphy.gif)
+
+
